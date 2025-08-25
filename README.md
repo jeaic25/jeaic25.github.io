@@ -1,1 +1,2 @@
-# jeaic25.github.io
+<<Jeaic Collins>>
+<<SI 338 Fall 2025
